@@ -1,0 +1,97 @@
+{
+  "servidor": {
+    "nombre": "EL AQUELARRE",
+    "pageTitle": "EL AQUELARRE // 0x000 — Acceso restringido",
+    "invitacion": "https://discord.gg/tu-invitacion",
+    "crest": "✚ FUNDADO EN LA SOMBRA ✚",
+    "tagline": "Una comunidad no es un lugar. Es un pacto que se firma cada noche, entre quienes ya no temen a la oscuridad.",
+    "ctaTexto": "Únete al ritual",
+    "scrollHint": "↓ desciende, si te atreves ↓"
+  },
+
+  "antesDeEntrar": {
+    "eyebrow": "Antes de entrar",
+    "titulo": "Lee esto primero",
+    "parrafos": [
+      "No todos los que llegan aquí están listos para quedarse. Este no es un servidor cualquiera: es un círculo cerrado, construido por quienes entendieron que el silencio también es un lenguaje.",
+      "Si buscas ruido, ya lo tienes en cualquier otro lado. Si buscas algo real —una comunidad que se escucha, que se cuida, que no le teme a lo extraño— entonces sigue bajando."
+    ],
+    "firma": "— EL CONSEJO, primera guardia"
+  },
+
+  "origen": {
+    "eyebrow": "Capítulo I",
+    "titulo": "El Origen",
+    "parrafos": [
+      "Nadie recuerda con exactitud cuándo empezó. Algunos dicen que este servidor nació de un grupo pequeño, harto de comunidades vacías, llenas de bots y reglas sin alma. Otros dicen que siempre estuvo aquí, esperando a que alguien lo encontrara.",
+      "Lo cierto es que El Aquelarre creció de boca en boca, de invitación en invitación, nunca de anuncios ni de publicidad. Cada persona que entra fue traída por otra que confió en que merecía estar aquí. Esa es la única moneda que aceptamos: confianza.",
+      "No hay jerarquías falsas ni roles decorativos. Hay guardianes que llevan tiempo cuidando el espacio, y hay recién llegados que todavía están aprendiendo el ritmo. Todos, sin excepción, están sujetos al mismo pacto."
+    ]
+  },
+
+  "mensajeSecreto": {
+    "eyebrow": "Transmisión interceptada",
+    "titulo": "Descifra el mensaje",
+    "mensajeDecodificado": "si llegaste aqui, perteneces."
+  },
+
+  "pacto": {
+    "eyebrow": "Las leyes del círculo",
+    "titulo": "El Pacto",
+    "reglas": [
+      { "numeral": "I",   "titulo": "Respeto entre las sombras",              "texto": "Ningún miembro ataca a otro. Aquí se discute, no se destruye." },
+      { "numeral": "II",  "titulo": "Nada de spam ni invocaciones falsas",    "texto": "Enlaces, publicidad o bots no invitados serán desterrados sin aviso." },
+      { "numeral": "III", "titulo": "El contenido tiene su cámara",          "texto": "Usa los canales correctos: cada tema tiene su propio altar." },
+      { "numeral": "IV",  "titulo": "Lealtad, no silencio",                  "texto": "Si algo está mal, repórtalo. Esta comunidad se protege entre todos." },
+      { "numeral": "V",   "titulo": "La edad importa",                      "texto": "Este espacio es para mayores de 16 años. Sé honesto sobre quién eres." },
+      { "numeral": "VI",  "titulo": "Lo que se comparte aquí, se queda aquí","texto": "No saques capturas de conversaciones privadas fuera de contexto." }
+    ]
+  },
+
+  "circulos": {
+    "eyebrow": "Dónde reunirse",
+    "titulo": "Los Círculos",
+    "canales": [
+      { "numero": "#01", "nombre": "general",             "texto": "El salón principal. Aquí arde la conversación todos los días." },
+      { "numero": "#02", "nombre": "arte-oscuro",          "texto": "Comparte lo que creas: dibujos, ediciones, fotografía, lo que sea." },
+      { "numero": "#03", "nombre": "memes-malditos",       "texto": "El humor negro tiene su propio rincón. Entra bajo tu propio riesgo." },
+      { "numero": "#04", "nombre": "gaming",                "texto": "Encuentra compañeros de partida y organiza sesiones nocturnas." },
+      { "numero": "#05", "nombre": "música-y-voz",         "texto": "Salas de voz abiertas para escuchar, cantar o simplemente estar." },
+      { "numero": "#06", "nombre": "anuncios",              "texto": "Eventos, cambios y noticias importantes del aquelarre." },
+      { "numero": "#07", "nombre": "teorías-y-misterios",  "texto": "Para quienes disfrutan armar rompecabezas y buscar patrones ocultos." },
+      { "numero": "#08", "nombre": "soporte",               "texto": "¿Problemas con el servidor o con alguien? Aquí te escuchamos." }
+    ]
+  },
+
+  "iniciados": {
+    "eyebrow": "Voces del círculo",
+    "titulo": "Los Iniciados",
+    "testimonios": [
+      { "texto": "Entré por curiosidad, me quedé porque nunca sentí tanta calma dentro del caos.", "autor": "miembro desde hace 2 años" },
+      { "texto": "Es el único server donde siento que si algo pasa, alguien realmente responde.",   "autor": "miembro desde hace 8 meses" },
+      { "texto": "No es perfecto, pero es de los pocos lugares en internet que se siente vivo.",     "autor": "guardián del círculo" }
+    ]
+  },
+
+  "faq": {
+    "eyebrow": "Dudas frecuentes",
+    "titulo": "Antes de Preguntar",
+    "preguntas": [
+      { "pregunta": "¿Necesito conocer a alguien para entrar?", "respuesta": "No. El enlace es abierto, pero una vez dentro se espera que sigas el pacto como cualquier otro miembro." },
+      { "pregunta": "¿Hay edad mínima?", "respuesta": "Sí, 16 años. No hacemos excepciones sobre esto." },
+      { "pregunta": "¿Puedo invitar a mis amigos?", "respuesta": "Claro, siempre que entiendan y respeten las reglas del círculo antes de unirse." },
+      { "pregunta": "¿Qué pasa si rompo el pacto?", "respuesta": "Depende de la falta: desde una advertencia hasta el destierro permanente. Sin dramas, solo consecuencias." }
+    ]
+  },
+
+  "final": {
+    "titulo": "El pacto te espera",
+    "texto": "No hace falta que creas en nada. Solo que llegues.",
+    "ctaTexto": "Entrar ahora"
+  },
+
+  "footer": {
+    "texto": "HECHO EN LA OSCURIDAD PARA LA COMUNIDAD — © EL AQUELARRE",
+    "eggMensajeOculto": "hola, curioso. gracias por llegar hasta el final."
+  }
+}

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EL AQUELARRE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- columnas de binario a los lados, decorativas -->
+  <div class="binary-rail left"><div class="col" id="railLeft"></div></div>
+  <div class="binary-rail right"><div class="col" id="railRight"></div></div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <canvas id="matrixCanvas"></canvas>
+    <div class="fog-layer"></div>
+    <div class="fog-layer two"></div>
+    <div class="crest" id="heroCrest"></div>
+    <div class="cipher-tag mono" id="heroCipher"></div>
+    <h1 id="heroTitle"><span class="glitch" data-text=""></span></h1>
+    <p class="tagline" id="heroTagline"></p>
+    <a href="#" class="cta" id="heroCta"></a>
+    <div class="scroll-hint" id="scrollHint"></div>
+  </section>
+
+  <div class="blood-divider" id="divider-1"></div>
+
+  <!-- ============ ANTES DE ENTRAR ============ -->
+  <section class="content" id="antes">
+    <div class="section-head">
+      <div class="eyebrow" id="antesEyebrow"></div>
+      <h2 id="antesTitulo"></h2>
+      <div class="rule"></div>
+    </div>
+    <div class="riddle-box">
+      <div id="antesParrafos"></div>
+      <div class="signature" id="antesFirma"></div>
+    </div>
+  </section>
+
+  <div class="blood-divider" id="divider-2"></div>
+
+  <!-- ============ EL ORIGEN (lore) ============ -->
+  <section class="content lore" id="origen">
+    <div class="section-head">
+      <div class="eyebrow" id="origenEyebrow"></div>
+      <h2 id="origenTitulo"></h2>
+      <div class="rule"></div>
+      <div class="binline" id="origenBinline"></div>
+    </div>
+    <div id="origenParrafos"></div>
+  </section>
+
+  <div class="blood-divider" id="divider-3"></div>
+
+  <!-- ============ TERMINAL DECODE ============ -->
+  <section class="content" id="mensaje">
+    <div class="section-head">
+      <div class="eyebrow" id="mensajeEyebrow"></div>
+      <h2 id="mensajeTitulo"></h2>
+      <div class="rule"></div>
+    </div>
+    <div class="terminal" id="terminalBox">
+      <div class="bar"><span></span><span></span><span></span></div>
+      <div class="line" id="terminalLine1"></div>
+      <div class="line" id="terminalLine2"></div>
+      <div class="decoded" id="decodedLine"></div>
+    </div>
+  </section>
+
+  <div class="blood-divider" id="divider-4"></div>
+
+  <!-- ============ EL PACTO ============ -->
+  <section class="content" id="pacto">
+    <div class="section-head">
+      <div class="eyebrow" id="pactoEyebrow"></div>
+      <h2 id="pactoTitulo"></h2>
+      <div class="rule"></div>
+    </div>
+    <div class="pacto" id="pactoLista"></div>
+  </section>
+
+  <div class="blood-divider" id="divider-5"></div>
+
+  <!-- ============ LOS CIRCULOS ============ -->
+  <section class="content" id="circulos">
+    <div class="section-head">
+      <div class="eyebrow" id="circulosEyebrow"></div>
+      <h2 id="circulosTitulo"></h2>
+      <div class="rule"></div>
+    </div>
+    <div class="circulos-grid" id="circulosGrid"></div>
+  </section>
+
+  <div class="blood-divider" id="divider-6"></div>
+
+  <!-- ============ LOS INICIADOS ============ -->
+  <section class="content" id="iniciados">
+    <div class="section-head">
+      <div class="eyebrow" id="iniciadosEyebrow"></div>
+      <h2 id="iniciadosTitulo"></h2>
+      <div class="rule"></div>
+    </div>
+    <div class="iniciados" id="iniciadosLista"></div>
+  </section>
+
+  <div class="blood-divider" id="divider-7"></div>
+
+  <!-- ============ FAQ ============ -->
+  <section class="content" id="preguntas">
+    <div class="section-head">
+      <div class="eyebrow" id="faqEyebrow"></div>
+      <h2 id="faqTitulo"></h2>
+      <div class="rule"></div>
+    </div>
+    <div id="faqLista"></div>
+  </section>
+
+  <!-- ============ CTA FINAL ============ -->
+  <section class="final">
+    <h2 id="finalTitulo"></h2>
+    <p id="finalTexto"></p>
+    <a href="#" class="cta" id="finalCta"></a>
+  </section>
+
+  <footer>
+    <span id="footerTexto"></span>
+    <div class="egg" id="egg">
+      <span class="raw" id="eggRaw"></span>
+      <div class="revealed" id="eggRevealed"></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
